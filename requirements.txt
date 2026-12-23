@@ -1,0 +1,6 @@
+mediapipe==0.10.21
+opencv-python
+pygame
+numpy<2
+scikit-learn
+pillow
